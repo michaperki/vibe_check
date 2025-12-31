@@ -1,0 +1,31 @@
+{
+  "name": "vibecheck",
+  "version": "0.1.0",
+  "private": true,
+  "description": "VibeCheck: a CLI-first agent runtime with simple loop + tools",
+  "bin": {
+    "vibecheck": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "start": "node dist/cli.js",
+    "demo": "node dist/cli.js demo",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agent",
+    "cli",
+    "tools",
+    "typescript"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}

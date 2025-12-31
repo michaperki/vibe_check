@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VibeCheck UI</title>
+    <style>
+      html, body { margin: 0; height: 100%; font-family: system-ui, sans-serif; }
+      .layout { display: grid; grid-template-columns: 320px 1fr; height: 100%; }
+      .sidebar { border-right: 1px solid #ddd; overflow: auto; }
+      .main { overflow: auto; padding: 12px 16px; }
+      .run-item { padding: 8px 10px; cursor: pointer; border-bottom: 1px solid #eee; }
+      .run-item:hover { background: #f6f6f6; }
+      .run-item.active { background: #eef6ff; }
+      .badge { display: inline-block; padding: 2px 6px; border-radius: 10px; font-size: 12px; }
+      .ok { background: #e6ffed; color: #036b26; }
+      .fail { background: #ffecec; color: #8a1f1f; }
+      .card { border: 1px solid #ddd; border-radius: 6px; padding: 10px; margin-bottom: 12px; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .timeline-item { padding: 6px 0; border-bottom: 1px dashed #eee; }
+      .muted { color: #666; }
+      .flex { display: flex; gap: 8px; align-items: center; }
+      .row { display: flex; gap: 12px; }
+      .col { flex: 1; }
+      .h { margin: 0 0 6px; font-size: 14px; font-weight: 600; }
+      .sub { margin: 0 0 6px; font-size: 12px; color: #555; }
+      details { margin-top: 8px; }
+      pre { background: #fafafa; border: 1px solid #eee; padding: 8px; border-radius: 4px; overflow: auto; }
+    </style>
+  </head>
+  <body>
+    <div class="layout">
+      <div class="sidebar">
+        <div id="threads"></div>
+        <div id="runs"></div>
+      </div>
+      <div class="main">
+        <div id="chat"></div>
+        <div id="details"></div>
+      </div>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+  </html>
